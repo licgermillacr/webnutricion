@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rocío Germillac</title>
+
+    <!-- Versiones de idioma -->
+    <link rel="alternate" hreflang="en" href="https://tudominio.com/">
+    <link rel="alternate" hreflang="es" href="https://tudominio.com/es/">
+    <link rel="alternate" hreflang="x-default" href="https://tudominio.com/">
+
+    <!-- Enlazar archivo CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">
+            <img src="./Assets/Logo-1.png" alt="Rocío Germillac - Nutrición">
+        </div>
+        <!-- BOTÓN MENÚ MÓVIL -->
+    <button class="menu-toggle" id="menuToggle"
+            aria-label="Abrir menú"
+            aria-expanded="false">
+        ☰
+    </button>
+    <!-- NAVEGACIÓN -->
+    <nav class="nav" id="mainNav">
+    <ul>
+        <li><a href="#inicio">Home</a></li>
+        <li><a href="#about">About me</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li class="lang-switch">
+            <a href="./" lang="en" hreflang="en" aria-current="true">EN</a>
+            <span aria-hidden="true">|</span>
+            <a href="es/" lang="es" hreflang="es">ES</a>
+        </li>
+    </ul>
+</nav>
+
+    </header>
+
+    
+<!-- HERO SECTION -->
+
+<section class="hero" id="inicio">
+
+    <!-- IMAGEN -->
+    <div class="hero-image">
+        <img src="./Assets/Hero.png"
+             alt="Rocío Germillac, nutricionista deportiva">
+    </div>
+
+    <!-- CONTENIDO -->
+    <div class="hero-content">
+
+        <h1>
+            Smart nutrition.<br> Fuel your performance.
+        </h1>
+
+        <p>
+            Personalised nutrition strategy for athletes.
+        </p>
+
+        <a href="https://cal.com/germillacr/primeracita" target="_blank" rel="noopener" class="hero-button">
+            Book your appointment!
+        </a>
+
+    </div>
+
+</section>
+
+<section id="about" class="about-section">
+
+    <div class="about-container">
+
+        <!-- Texto About me -->
+        <div class="about-text">
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Sed do eiusmod tempor incididunt ut labore et dolore magna
+                aliqua. Ut enim ad minim veniam.
+            </p>
+        </div>
+
+        <!-- Perfil profesional -->
+        <div class="about-profile">
+            <img src="./Assets/about.png" alt="Rocío Germillac">
+
+            <div class="profile-info">
+                <p>Rocío Germillac López</p>
+                <span>CAT 003118</span>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="services" class="services-section">
+
+    <div class="services-container">
+
+        <h2>Services</h2>
+
+        <ul class="services-list">
+            <li>Clinical Nutrition</li>
+            <li>Sports Nutrition</li>
+            <li>Body Composition Analysis</li>
+            <li>Pediatric Nutrition</li>
+            <li>Sports Club Consulting</li>
+            <li>Nutrition Education Activities</li>
+            <li>R&D Consulting</li>
+            <li>Group Menu Planning</li>
+        </ul>
+
+    </div>
+
+</section>
+
+
+<section class="contact" id="contact">
+
+    <div class="contact__inner">
+
+        <h2 class="contact__title">Let's talk!</h2>
+
+        <form class="contact-form" id="contactForm"
+      action="https://api.web3forms.com/submit" method="post">
+
+            <input type="hidden" name="access_key" value="e1150de6-7d7d-46d2-b9b0-723b04763f22">
+            <input type="hidden" name="subject" value="Nuevo mensaje desde la web">
+            <input type="hidden" name="from_name" value="Web Rocío Germillac">
+            <input type="checkbox" name="botcheck" tabindex="-1"
+                autocomplete="off" style="display:none">
+
+            <div class="field">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name"
+                       autocomplete="name" required>
+            </div>
+
+            <div class="field">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone"
+                       autocomplete="tel">
+            </div>
+
+            <div class="field">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email"
+                       autocomplete="email" required>
+            </div>
+
+            <div class="field">
+                <label for="message">Your message</label>
+                <textarea id="message" name="message"
+                          rows="5" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--send">
+                Send
+            </button>
+
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+
+        <a href="https://cal.com/germillacr/primeracita" target="_blank" rel="noopener" class="hero-button contact__booking">
+            Book your appointment!
+        </a>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer__inner">
+
+        <div class="footer__logo">
+            <img src="./Assets/Logo-negro.png"        alt="Rocío Germillac">
+        </div>
+
+        <div class="footer__social">
+
+            <a href="www.instagram.com/rociogermillac"
+               target="_blank"
+               aria-label="Instagram">
+                <img src="./Assets/Instagram-dark.png" alt="">
+            </a>
+
+            <a href="https://www.linkedin.com/in/rocio-germillac-lopez/"
+               target="_blank"
+               aria-label="LinkedIn">
+                <img src="./Assets/Linkedin-dark.png" alt="">
+            </a>
+
+        </div>
+
+    </div>
+
+</footer>
+        
+</main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
